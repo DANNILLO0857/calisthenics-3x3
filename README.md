@@ -59,5 +59,11 @@ Rest timer presets, start/pause/reset; running totals and indoor card styling; l
 ## V5.5.1.25 — Mind Atmosphere
 Six selectable atmospheres (five local synthesized MP3s and silence), original bowls preserved, saved sound and volume preferences, three local vector landscape illustrations. Jay Shetty photo and real photography unavailable (network DNS failure); no new portrait or verified quote. Guided voice and previous functional bugs remain pending. No changes to other section layouts. Browser/iPhone and offline playback tests pending.
 
-## V5.5.1.26
+## V5.5.1.27
 Partial stability build: modal cleanup, responsive containment, navigation scroll reset, PNG share/download fallback. Existing names verified in markup. Photos and natural voice remain pending (network DNS unavailable). GPS unchanged.
+
+### V5.5.1.27 — Running & Mind Experience
+- Optional online Leaflet 1.9.4 / OpenStreetMap map for recorded GPS routes; user must explicitly load it. CDN and tile availability require network. No offline tile caching or API key. Attribution retained. Public tile service has usage limits/policy, not guaranteed for production scale.
+- New 1080×1350 PNG card with proportion-preserving route trace, not map tiles. Existing share/download mechanism retained.
+- Running viewport safeguards and scroll reset on start/summary. No GPS algorithm changes.
+- Mind audio and images unchanged: natural voice and original photos remain pending. External downloads unavailable in build environment. Browser/iPhone and online map tests pending.
