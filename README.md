@@ -59,11 +59,17 @@ Rest timer presets, start/pause/reset; running totals and indoor card styling; l
 ## V5.5.1.25 — Mind Atmosphere
 Six selectable atmospheres (five local synthesized MP3s and silence), original bowls preserved, saved sound and volume preferences, three local vector landscape illustrations. Jay Shetty photo and real photography unavailable (network DNS failure); no new portrait or verified quote. Guided voice and previous functional bugs remain pending. No changes to other section layouts. Browser/iPhone and offline playback tests pending.
 
-## V5.5.1.27
+## V5.5.1.28
 Partial stability build: modal cleanup, responsive containment, navigation scroll reset, PNG share/download fallback. Existing names verified in markup. Photos and natural voice remain pending (network DNS unavailable). GPS unchanged.
 
-### V5.5.1.27 — Running & Mind Experience
+### V5.5.1.28 — Running & Mind Experience
 - Optional online Leaflet 1.9.4 / OpenStreetMap map for recorded GPS routes; user must explicitly load it. CDN and tile availability require network. No offline tile caching or API key. Attribution retained. Public tile service has usage limits/policy, not guaranteed for production scale.
 - New 1080×1350 PNG card with proportion-preserving route trace, not map tiles. Existing share/download mechanism retained.
 - Running viewport safeguards and scroll reset on start/summary. No GPS algorithm changes.
 - Mind audio and images unchanged: natural voice and original photos remain pending. External downloads unavailable in build environment. Browser/iPhone and online map tests pending.
+
+## V5.5.1.28
+Native canvas map removes external Leaflet dependency. Live GPS map and automatic summary map request OSM tiles; successful complete tile load is included in PNG. Offline or failed requests show explicit route-only fallback. No new photography or narration: external downloads unavailable. Existing illustrations and audio unchanged. Map requests disclose approximate route area to tile provider. Live map uses online tiles only, no offline tile downloads.
+
+## V5.5.1.29 — Photo wiring
+Optional local WebP files: images/jay-shetty.webp, images/mind-present.webp, images/mind-stress.webp, images/mind-night.webp. Actual photos not supplied; existing fallbacks remain. Optional cache entries cannot block installation. After adding photos, bump service worker cache version to refresh offline assets. No Running changes except version references.
