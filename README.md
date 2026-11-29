@@ -58,3 +58,6 @@ Rest timer presets, start/pause/reset; running totals and indoor card styling; l
 
 ## V5.5.1.25 — Mind Atmosphere
 Six selectable atmospheres (five local synthesized MP3s and silence), original bowls preserved, saved sound and volume preferences, three local vector landscape illustrations. Jay Shetty photo and real photography unavailable (network DNS failure); no new portrait or verified quote. Guided voice and previous functional bugs remain pending. No changes to other section layouts. Browser/iPhone and offline playback tests pending.
+
+## V5.5.1.26
+Partial stability build: modal cleanup, responsive containment, navigation scroll reset, PNG share/download fallback. Existing names verified in markup. Photos and natural voice remain pending (network DNS unavailable). GPS unchanged.
